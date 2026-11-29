@@ -270,13 +270,125 @@ a.card-link:hover{text-decoration:underline}
 <div style="flex: 1 1 240px; min-width: 0; background: #16273D; border-radius: 16px; padding: 22px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; letter-spacing: 2px; font-weight: 600; color: #A9B8CC">PHONE</span><a href="tel:+19282346174" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 24px; color: #F3F6FA">928-234-6174</a><span style="font-size: 15px; line-height: 1.4; color: #A9B8CC">Text or call, and I'll get back to you as soon as possible.</span></div>
 <div style="flex: 1 1 240px; min-width: 0; background: #16273D; border-radius: 16px; padding: 22px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; letter-spacing: 2px; font-weight: 600; color: #A9B8CC">EMAIL</span><a href="mailto:contact@fidjitpc.com" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 24px; color: #F3F6FA; overflow-wrap: anywhere">contact@fidjitpc.com</a></div>
 </div>
+<style>
+.cf-field{display:flex;flex-direction:column;gap:6px;flex:1 1 220px;min-width:0}
+.cf-label{font-size:14px;font-weight:600;letter-spacing:.5px;color:#A9B8CC}
+.cf-input{font:inherit;font-size:16px;color:#F3F6FA;background:#0E1A2B;border:1.5px solid #3A5170;border-radius:10px;padding:12px 14px;min-height:48px;box-sizing:border-box;width:100%}
+.cf-input:focus{outline:2px solid #2DD4BF;outline-offset:1px;border-color:#2DD4BF}
+textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
+.cf-choice{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;color:#E7EEF7;cursor:pointer}
+.cf-choice input{width:20px;height:20px;accent-color:#2DD4BF}
+.cf-submit{font:inherit;font-weight:600;font-size:16px;min-height:48px;padding:0 28px;background:#2DD4BF;color:#0E1A2B;border:0;border-radius:10px;cursor:pointer}
+.cf-submit:hover{background:#5EEAD4}
+.cf-submit:disabled{opacity:.6;cursor:wait}
+.cf-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+</style>
+<form id="contact-form" action="https://script.google.com/macros/s/AKfycbz8IhdR1Km3Zj-ufeQSvq5rovqlgS2FUfPFO8bhhHu8iQPw8p_ErGtHquIZdOMbBqPWLA/exec" method="post" style="position: relative; background: #16273D; border-radius: 16px; padding: 28px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; max-width: 860px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 24px">Send a request</span>
+<span style="font-size: 15px; line-height: 1.5; color: #A9B8CC">I'll get back to you as soon as possible with a price and a time.</span>
+</div>
+
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 28px">
+<legend class="cf-label" style="padding: 0; margin-bottom: 4px">This is for</legend>
+<label class="cf-choice"><input type="radio" name="customer_type" value="Home" checked> Home</label>
+<label class="cf-choice"><input type="radio" name="customer_type" value="Business"> Business</label>
+</fieldset>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label class="cf-field"><span class="cf-label">Service</span>
+<select class="cf-input" name="service">
+<option value="Not sure / something else">Not sure / something else</option>
+<option value="Computer repair &amp; tune-up">Computer repair &amp; tune-up</option>
+<option value="Printers">Printers</option>
+<option value="Internet &amp; Wi-Fi">Internet &amp; Wi-Fi</option>
+<option value="Phone systems">Phone systems</option>
+<option value="Internet, firewall &amp; remote access">Internet, firewall &amp; remote access</option>
+<option value="Servers, backups &amp; hardware">Servers, backups &amp; hardware</option>
+<option value="User setup &amp; transfers">User setup &amp; transfers</option>
+<option value="Point of sale">Point of sale</option>
+<option value="Software support">Software support</option>
+<option value="Data analytics &amp; reporting">Data analytics &amp; reporting</option>
+<option value="Healthcare IT">Healthcare IT</option>
+</select></label>
+<label class="cf-field"><span class="cf-label">How soon?</span>
+<select class="cf-input" name="urgency">
+<option value="Not urgent">Not urgent</option>
+<option value="This week">This week</option>
+<option value="As soon as possible">As soon as possible</option>
+</select></label>
+<label class="cf-field"><span class="cf-label">Remote or on-site</span>
+<select class="cf-input" name="where">
+<option value="Either">Either is fine</option>
+<option value="Remote">Remote</option>
+<option value="On-site">On-site</option>
+</select></label>
+</div>
+
+<label class="cf-field" style="flex: none"><span class="cf-label">What's going on?</span>
+<textarea class="cf-input" name="details" required maxlength="4000" placeholder="What you're seeing, what you've tried, and any deadline."></textarea>
+<span style="font-size: 14px; color: #A9B8CC">Please don't include passwords, account numbers or patient information.</span>
+</label>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label class="cf-field"><span class="cf-label">Name</span><input class="cf-input" name="name" required maxlength="200" autocomplete="name"></label>
+<label class="cf-field"><span class="cf-label">Town</span><input class="cf-input" name="town" maxlength="200" autocomplete="address-level2" placeholder="e.g. Springfield"></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label class="cf-field"><span class="cf-label">Phone</span><input class="cf-input" name="phone" type="tel" maxlength="200" autocomplete="tel"></label>
+<label class="cf-field"><span class="cf-label">Email</span><input class="cf-input" name="email" type="email" maxlength="200" autocomplete="email"></label>
+</div>
+<span style="font-size: 14px; color: #A9B8CC; margin-top: -8px">A phone number or an email, whichever you prefer.</span>
+
+<div class="cf-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<button class="cf-submit" id="cf-submit" type="submit">Send request</button>
+<p id="cf-status" role="status" aria-live="polite" style="margin: 0; font-size: 16px; line-height: 1.5"></p>
+</div>
+<span style="font-size: 14px; color: #A9B8CC">Your request goes only to me. See the <a href="/privacy/" style="color: #5EEAD4; text-decoration: underline">privacy notice</a>.</span>
+</form>
+<script>
+(function () {
+  var f = document.getElementById('contact-form');
+  if (!f || !window.fetch || !window.URLSearchParams) return; // no JS support: the form posts normally
+  var status = document.getElementById('cf-status');
+  var btn = document.getElementById('cf-submit');
+  function show(msg, isError) { status.textContent = msg; status.style.color = isError ? '#FCA5A5' : '#5EEAD4'; }
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (!f.phone.value.trim() && !f.email.value.trim()) {
+      show('Please add a phone number or an email so I can reply.', true);
+      f.phone.focus();
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Sending...'; show('', false);
+    var data = new URLSearchParams(new FormData(f));
+    data.set('format', 'json');
+    fetch(f.action, { method: 'POST', body: data })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j && j.ok) { f.reset(); show('Thanks, your request is in. I\'ll get back to you as soon as possible.', false); }
+        else { show((j && j.error) || 'Something went wrong. Please text or call 928-234-6174.', true); }
+      })
+      .catch(function () {
+        show('Your request may not have gone through. Please text or call 928-234-6174, or email contact@fidjitpc.com.', true);
+      })
+      .then(function () { btn.disabled = false; btn.textContent = 'Send request'; });
+  });
+})();
+</script>
+
 </div>
 </div>
 
 <div style="background: #0A1422; color: #A9B8CC">
 <div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 28px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; font-size: 14px; line-height: 1.5">
 <span>FidjitPC · Eugene, Oregon · Serving communities from central Oregon to the coast</span>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a class="nav-link" href="/privacy/" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Privacy</a>
 <a class="nav-link" href="#home" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Back to top</a>
+</div>
 </div>
 </div>
 
