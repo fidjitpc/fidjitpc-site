@@ -375,6 +375,7 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 (function () {
   var f = document.getElementById('contact-form');
   if (!f) return;
+  var loadedAt = Date.now();  // the script screens out submissions made seconds after load
   // Service list follows "This is for": home shows the short list, business the full one.
   // Without JS every option shows, which still works.
   var sel = document.getElementById('cf-service');
@@ -410,6 +411,12 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
       f.phone.focus();
       return;
     }
+    var digits = f.phone.value.replace(/\D/g, '');
+    if (digits && !(digits.length === 10 || (digits.length === 11 && digits.charAt(0) === '1'))) {
+      show('Please enter a 10-digit phone number, like 541-555-0100.', true);
+      f.phone.focus();
+      return;
+    }
     if (pref === 'Email' && !f.email.value.trim()) {
       show('Please add an email address so I can reply.', true);
       f.email.focus();
@@ -418,13 +425,14 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
     btn.disabled = true; btn.textContent = 'Sending...'; show('', false);
     var data = new URLSearchParams(new FormData(f));
     data.set('format', 'json');
+    data.set('t', String(Math.round((Date.now() - loadedAt) / 1000)));
     fetch(f.action, { method: 'POST', body: data })
       .then(function (r) { return r.json(); })
       .then(function (j) {
         if (j && j.ok) {
           // GA4 lead event (only when the tag is on the page): page, service and home/business.
           // Never name, phone, email, city or details.
-          if (typeof window.gtag === 'function') {
+          if (typeof window.gtag === 'function' && !j.held) {
             window.gtag('event', 'generate_lead', {
               form_page: location.pathname,
               service: sel.value,
