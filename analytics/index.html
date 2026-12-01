@@ -196,25 +196,27 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 
 <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 28px">
 <legend class="cf-label" style="padding: 0; margin-bottom: 4px">This is for</legend>
-<label class="cf-choice"><input type="radio" name="customer_type" value="Home" checked> Home</label>
-<label class="cf-choice"><input type="radio" name="customer_type" value="Business"> Business</label>
+<label class="cf-choice"><input type="radio" name="customer_type" value="Home"> Home</label>
+<label class="cf-choice"><input type="radio" name="customer_type" value="Business" checked> Business</label>
 </fieldset>
 
 <div style="display: flex; flex-wrap: wrap; gap: 16px">
 <label class="cf-field"><span class="cf-label">Service</span>
-<select class="cf-input" name="service">
-<option value="Not sure / something else">Not sure / something else</option>
-<option value="Computer repair &amp; tune-up">Computer repair &amp; tune-up</option>
-<option value="Printers">Printers</option>
-<option value="Internet &amp; Wi-Fi">Internet &amp; Wi-Fi</option>
-<option value="Phone systems">Phone systems</option>
-<option value="Internet, firewall &amp; remote access">Internet, firewall &amp; remote access</option>
-<option value="Servers, backups &amp; hardware">Servers, backups &amp; hardware</option>
-<option value="User setup &amp; transfers">User setup &amp; transfers</option>
-<option value="Point of sale">Point of sale</option>
-<option value="Software support">Software support</option>
-<option value="Data analytics &amp; reporting" selected>Data analytics &amp; reporting</option>
-<option value="Healthcare IT">Healthcare IT</option>
+<select class="cf-input" name="service" id="cf-service" required>
+<option value="" disabled>Choose a service</option>
+<!-- data-for: which "This is for" choice shows the option. Alphabetical; "Not sure" last. -->
+<option value="Computer repair &amp; tune-up" data-for="home business">Computer repair &amp; tune-up</option>
+<option value="Data analytics &amp; reporting" selected data-for="business">Data analytics &amp; reporting</option>
+<option value="Healthcare IT" data-for="business">Healthcare IT</option>
+<option value="Internet &amp; Wi-Fi" data-for="home">Internet &amp; Wi-Fi</option>
+<option value="Internet, firewall &amp; remote access" data-for="business">Internet, firewall &amp; remote access</option>
+<option value="Phone systems" data-for="business">Phone systems</option>
+<option value="Point of sale" data-for="business">Point of sale</option>
+<option value="Printers" data-for="home business">Printers</option>
+<option value="Servers, backups &amp; hardware" data-for="business">Servers, backups &amp; hardware</option>
+<option value="Software support" data-for="business">Software support</option>
+<option value="User setup &amp; transfers" data-for="business">User setup &amp; transfers</option>
+<option value="Not sure / something else" data-for="home business">Not sure / something else</option>
 </select></label>
 <label class="cf-field"><span class="cf-label">How soon?</span>
 <select class="cf-input" name="urgency">
@@ -262,12 +264,35 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 <script>
 (function () {
   var f = document.getElementById('contact-form');
-  if (!f || !window.fetch || !window.URLSearchParams) return; // no JS support: the form posts normally
+  if (!f) return;
+  // Service list follows "This is for": home shows the short list, business the full one.
+  // Without JS every option shows, which still works.
+  var sel = document.getElementById('cf-service');
+  var all = [].slice.call(sel.options);
+  function syncServices() {
+    var who = ((f.querySelector('input[name="customer_type"]:checked') || {}).value || 'Home').toLowerCase();
+    var keep = sel.value;
+    while (sel.options.length) sel.remove(0);
+    all.forEach(function (o) {
+      var forList = o.getAttribute('data-for');
+      if (!forList || forList.split(' ').indexOf(who) >= 0) sel.add(o);
+    });
+    var stillThere = all.some(function (o) { return o.value === keep && o.parentNode === sel; });
+    sel.value = stillThere ? keep : '';
+    if (!stillThere) sel.options[0].selected = true;
+  }
+  [].forEach.call(f.querySelectorAll('input[name="customer_type"]'), function (r) {
+    r.addEventListener('change', syncServices);
+  });
+  f.addEventListener('reset', function () { setTimeout(syncServices, 0); });
+  syncServices();
+  if (!window.fetch || !window.URLSearchParams) return; // no fetch: the form posts normally
   var status = document.getElementById('cf-status');
   var btn = document.getElementById('cf-submit');
   function show(msg, isError) { status.textContent = msg; status.style.color = isError ? '#FCA5A5' : '#5EEAD4'; }
   f.addEventListener('submit', function (ev) {
     ev.preventDefault();
+    if (!sel.value) { show('Please choose a service (or "Not sure / something else").', true); sel.focus(); return; }
     var pref = (f.querySelector('input[name="contact_pref"]:checked') || {}).value;
     if (!pref) { show('Please pick the best way to reach you: text, call or email.', true); return; }
     if (pref !== 'Email' && !f.phone.value.trim()) {
