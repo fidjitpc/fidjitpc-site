@@ -1,6 +1,18 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JREHM1NEBL"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-JREHM1NEBL');
+// Phone, text and email link taps: only the link type is sent.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"], a[href^="mailto:"]');
+  if (a) gtag('event', 'contact_click', { method: a.getAttribute('href').split(':')[0] });
+});
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Notice | FidjitPC</title>
@@ -55,7 +67,10 @@ a.nav-link:hover{color:#2DD4BF}
 <li><strong>What I see while working.</strong> When I work on your computers, network or software, I may see files and information stored on them. I only look at what the job needs.</li>
 <li><strong>Billing records.</strong> If you hire me, I keep the records needed for quotes, invoices and taxes.</li>
 </ul>
-<p>This website doesn't use cookies, analytics, advertising or tracking of any kind.</p>
+<h2>Website analytics</h2>
+<p>This website uses Google Analytics to count visits: which pages are viewed, how visitors found the site, and general device and location information (city level, not exact). Google Analytics uses cookies to do this. It doesn't store IP addresses.</p>
+<p>It also counts when the request form is sent and when a phone, text or email link is tapped. For the form, only the page, the service picked and home or business are counted. Your name, phone number, email address, city and message are never sent to Google.</p>
+<p>I don't use Google Analytics for advertising, and Google signals is turned off. Analytics data is kept for 14 months. To opt out on any site, use Google's <a href="https://tools.google.com/dlpage/gaoptout">Analytics opt-out browser add-on</a>, or block cookies in your browser.</p>
 
 <h2>How I use it</h2>
 <p>Only to answer your request, give you a price, schedule and do the work, follow up on that work, and keep business records. If you give an email address on the request form, you get one automatic confirmation that it arrived. I don't use it for marketing lists, and I don't sell, rent or trade it.</p>
@@ -66,6 +81,7 @@ a.nav-link:hover{color:#2DD4BF}
 <li><strong>Google Workspace</strong> stores my email and the requests sent through the website form.</li>
 <li><strong>GitHub Pages</strong> hosts this website and may keep standard server logs, such as IP addresses, for security.</li>
 <li><strong>Google Fonts</strong> supplies this site's fonts, so your browser connects to Google when the page loads.</li>
+<li><strong>Google Analytics</strong> counts website visits, as described above.</li>
 </ul>
 <p>Beyond those, I share your information only when you ask me to (for example, opening a warranty case with a manufacturer for you) or when the law requires it.</p>
 
