@@ -26,6 +26,11 @@ body{margin:0}
 a{text-decoration:none}
 a.nav-link:hover{color:#2DD4BF}
 a.card-link:hover{text-decoration:underline}
+.sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px;align-items:start}
+@media (max-width:720px){.sample-grid{grid-template-columns:1fr}}
+#sample-viewer{border:0;padding:0;background:transparent;max-width:min(1100px,96vw);max-height:94vh}
+#sample-viewer::backdrop{background:rgba(14,26,43,.82)}
+#sample-viewer img{display:block;max-width:100%;max-height:90vh;width:auto;height:auto;border-radius:10px;cursor:zoom-out}
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -52,7 +57,8 @@ a.card-link:hover{text-decoration:underline}
 <p style="margin: 0; font-size: 19px; line-height: 1.55; color: #C3D0E0; max-width: 740px">I pull the numbers out of the systems you already use, put them side by side, and show you the trends and the problems in plain language, with a short list of what to do about them. Once, or every month.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#analytics-pricing" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2DD4BF; color: #0E1A2B; font-weight: 600; font-size: 16px; border-radius: 10px; box-sizing: border-box">See prices</a>
-<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border: 1.5px solid #3A5170; color: #F3F6FA; font-weight: 600; font-size: 16px; border-radius: 10px; box-sizing: border-box">Book a free 30-minute call</a>
+<a href="#sample" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2DD4BF; color: #0E1A2B; font-weight: 600; font-size: 16px; border-radius: 10px; box-sizing: border-box">Samples</a>
+<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2DD4BF; color: #0E1A2B; font-weight: 600; font-size: 16px; border-radius: 10px; box-sizing: border-box">Book a free 30-minute call</a>
 </div>
 </div>
 </div>
@@ -130,6 +136,48 @@ a.card-link:hover{text-decoration:underline}
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C3D0E0">Which jobs and customers are most profitable? How long do invoices take to get paid? Where is time going that never gets billed?</p>
 </div>
 </div>
+</div>
+</div>
+
+<div id="sample" style="background: #FFFFFF">
+<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #0F766E">SAMPLE REPORT</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; color: #0E1A2B">See what you get.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A5B72">A made-up heating and air company's sales export, turned into plain answers: Are sales up? What's driving it? Which customers have gone quiet? Can the numbers be trusted? Every report comes with a matching Excel workbook.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A5B72">The business and data are fictional. The layout is the same as a real FidjitPC report.</p>
+</div>
+<div class="sample-grid">
+<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/samples/yoy-sales-answer.png" alt="Sample report page: seven business questions answered from the data, with headline numbers" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
+<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">The answer.</b> Seven questions, answered in plain language, with the headline numbers.</figcaption>
+</figure>
+<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/samples/yoy-sales-monthly.png" alt="Sample report page: monthly sales chart comparing 2025 and 2026, running total and table" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
+<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">Monthly trends.</b> This year against last, month by month, with a running total.</figcaption>
+</figure>
+<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/samples/yoy-sales-lost-customers.png" alt="Sample report page: commercial accounts that stopped buying and homeowners who haven't called back" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
+<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">Lost customers.</b> Who stopped buying, what they were worth, and who to call first.</figcaption>
+</figure>
+<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/samples/yoy-sales-action-plan.png" alt="Sample report page: action plan with five next steps and timing" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
+<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">Action plan.</b> What to do next, and when.</figcaption>
+</figure>
+</div>
+<dialog id="sample-viewer" aria-label="Sample report page"><img alt=""></dialog>
+<script>
+(function () {
+  var dlg = document.getElementById('sample-viewer'), big = dlg.querySelector('img');
+  function open(img) { big.src = img.src; big.alt = img.alt; if (dlg.showModal) dlg.showModal(); }
+  document.querySelectorAll('.sample-img').forEach(function (img) {
+    img.addEventListener('click', function () { open(img); });
+    img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+  });
+  dlg.addEventListener('click', function () { dlg.close(); });
+  big.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+})();
+</script>
 </div>
 </div>
 
