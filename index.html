@@ -18,6 +18,17 @@ document.addEventListener('click', function (e) {
 <title>FidjitPC IT Support | Eugene, Oregon</title>
 <meta name="description" content="IT support for homes and businesses from central Oregon to the coast. Healthcare IT, posted prices, available evenings and weekends.">
 <link rel="canonical" href="https://fidjitpc.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FidjitPC">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://fidjitpc.com/">
+<meta property="og:title" content="FidjitPC IT Support | Eugene, Oregon">
+<meta property="og:description" content="IT support for homes and businesses from central Oregon to the coast. Healthcare IT, posted prices, available evenings and weekends.">
+<meta property="og:image" content="https://fidjitpc.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FidjitPC logo: Local IT help, without the corporate markup.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <style>
@@ -27,6 +38,9 @@ a{text-decoration:none}
 a.nav-link:hover{color:#2DD4BF}
 a.pill:hover{border-color:#2DD4BF;color:#2DD4BF}
 a.card-link:hover{text-decoration:underline}
+/* Phones: keep all five nav links on one line (measured: 321px at 375 wide, 305px at 360 wide). */
+@media (max-width:420px){nav[aria-label="Main"]{column-gap:16px!important}nav[aria-label="Main"] a.nav-link{font-size:15px!important}}
+@media (max-width:370px){nav[aria-label="Main"]{column-gap:12px!important}}
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -38,6 +52,53 @@ a.card-link:hover{text-decoration:underline}
 .brand-name{display:inline-block;animation:fj-name-in .6s ease-out 1.05s both}
 @media (prefers-reduced-motion:reduce){.brand-mark,.brand-name{animation:none}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ComputerRepair",
+ "name": "FidjitPC",
+ "legalName": "FidjitPC LLC",
+ "telephone": "+1-541-255-1969",
+ "email": "contact@fidjitpc.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Eugene",
+  "addressRegion": "OR",
+  "addressCountry": "US"
+ },
+ "areaServed": [
+  {
+   "@type": "City",
+   "name": "Eugene"
+  },
+  {
+   "@type": "City",
+   "name": "Springfield"
+  },
+  {
+   "@type": "State",
+   "name": "Oregon"
+  }
+ ],
+ "@id": "https://fidjitpc.com/#business",
+ "url": "https://fidjitpc.com/",
+ "logo": "https://fidjitpc.com/logo.png",
+ "image": "https://fidjitpc.com/og-image.png",
+ "description": "IT support for homes and businesses from central Oregon to the coast. Healthcare IT, posted prices, available evenings and weekends.",
+ "sameAs": [
+  "https://www.facebook.com/FidjitPC/",
+  "https://share.google/2wD7JVDTJJpCB35qN"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "name": "FidjitPC",
+ "url": "https://fidjitpc.com/"
+}
+</script>
 </head>
 <body>
 <div style="display: flex; flex-direction: column; font-family: 'Inter', system-ui, sans-serif; color: #0E1A2B; background: #F6F8FB">
@@ -481,6 +542,8 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 <div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 28px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; font-size: 14px; line-height: 1.5">
 <span>FidjitPC · Eugene, Oregon · Serving communities from central Oregon to the coast</span>
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a class="nav-link" href="https://www.facebook.com/FidjitPC/" rel="noopener" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Facebook</a>
+<a class="nav-link" href="https://share.google/2wD7JVDTJJpCB35qN" rel="noopener" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Google reviews</a>
 <a class="nav-link" href="/privacy/" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Privacy</a>
 <a class="nav-link" href="#home" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Back to top</a>
 </div>
