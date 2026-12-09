@@ -98,6 +98,12 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 .nav-item{color:var(--nav-text);font-size:var(--text-base);font-weight:500;display:inline-flex;align-items:center;min-height:44px}
 .footer-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;font-size:var(--text-xs);line-height:1.5}
 .footer-link{color:var(--nav-text);display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+.container--social{padding:28px var(--gutter) 0}
+.container--social:empty{display:none}
+.social-links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 12px}
+.social-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--navy-600);border-radius:999px;color:var(--nav-text);font-size:var(--text-sm);font-weight:500}
+.social-link:hover{border-color:var(--teal-400);color:var(--teal-400)}
+.social-icon{width:18px;height:18px;flex:none;fill:currentColor}
 
 /* Headings */
 .display{margin:0;font-family:var(--font-display);font-weight:700;line-height:1.05}
