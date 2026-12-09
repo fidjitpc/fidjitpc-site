@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IevN2k2hwgvwLqmHZ9Sw7aRXClWA9bCn+LMWQcbvGVE=' 'sha256-aLZKh2Z/Xsv229aGEYdLPKAujPEYHULlyob95QwfxeM=' 'sha256-5Bzxjdrk69SdU9B0RCu3WSnEX3TkMumcp/UnS1LHpL4=' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://script.google.com https://script.googleusercontent.com; form-action 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JREHM1NEBL"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -13,7 +16,6 @@ document.addEventListener('click', function (e) {
   if (a) gtag('event', 'contact_click', { method: a.getAttribute('href').split(':')[0] });
 });
 </script>
-<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Analytics for Small Business | FidjitPC</title>
 <meta name="description" content="Pull your business data together, see the trends, and find the problems. One-time reports and monthly reporting with posted prices. Eugene, Oregon.">
@@ -29,154 +31,144 @@ document.addEventListener('click', function (e) {
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="FidjitPC logo: Local IT help, without the corporate markup.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
-<style>
-html{scroll-behavior:smooth}
-body{margin:0}
-a{text-decoration:none}
-a.nav-link:hover{color:#2DD4BF}
-a.card-link:hover{text-decoration:underline}
-.sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px;align-items:start}
-@media (max-width:720px){.sample-grid{grid-template-columns:1fr}}
-#sample-viewer{border:0;padding:0;background:transparent;max-width:min(1100px,96vw);max-height:94vh}
-#sample-viewer::backdrop{background:rgba(14,26,43,.82)}
-#sample-viewer img{display:block;max-width:100%;max-height:90vh;width:auto;height:auto;border-radius:10px;cursor:zoom-out}
-</style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
-<div style="display: flex; flex-direction: column; font-family: 'Inter', system-ui, sans-serif; color: #0E1A2B; background: #F6F8FB">
-
-<div id="top" style="background: #0E1A2B; color: #F3F6FA">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 14px 24px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px">
-<a href="/" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F3F6FA; display: inline-flex; align-items: center; min-height: 44px"><svg width="40" height="40" aria-hidden="true" focusable="false" style="margin-right: 10px; flex: none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="#2DD4BF" fill-rule="evenodd" d="M62.87 5.34L61.72 3.70L61.78 3.61L61.84 3.52L62.22 3.68Q62.61 3.84 64.34 4.72Q66.07 5.60 67.04 6.24Q68.00 6.89 69.15 7.91Q70.31 8.93 71.12 9.88Q71.94 10.83 72.69 11.98Q73.44 13.14 74.02 14.29Q74.61 15.45 75.41 17.66Q76.22 19.87 76.63 20.54Q77.05 21.21 78.23 22.37Q79.41 23.53 81.12 24.72L82.82 25.90L82.89 25.78Q82.96 25.65 82.84 25.07Q82.73 24.49 81.79 21.22Q80.85 17.95 80.68 16.79Q80.51 15.64 80.51 15.06Q80.51 14.48 80.61 14.41L80.70 14.34L81.41 15.18Q82.12 16.02 83.56 18.81Q85.00 21.61 89.24 31.90Q93.47 42.20 93.45 42.88Q93.43 43.55 93.03 44.79Q92.64 46.02 92.19 46.90Q91.74 47.79 91.23 48.39Q90.71 49.00 90.52 49.10L90.33 49.20L90.23 49.12Q90.14 49.04 89.39 47.64Q88.63 46.25 88.13 45.66Q87.63 45.07 85.52 43.62Q83.40 42.16 80.99 40.79Q78.59 39.42 78.50 39.46L78.42 39.51L78.48 39.80Q78.55 40.09 79.87 44.32Q81.20 48.56 82.47 49.42L83.74 50.29L82.89 51.32Q82.05 52.35 81.28 52.98Q80.51 53.60 79.93 53.91L79.36 54.23L76.97 50.81Q74.59 47.40 73.16 45.76Q71.73 44.13 70.44 43.16Q69.15 42.19 66.84 41.19Q64.53 40.20 63.67 39.69Q62.80 39.18 61.27 37.90Q59.73 36.62 58.69 35.47L57.66 34.31L57.73 34.23Q57.80 34.14 60.97 34.53Q64.15 34.93 65.79 34.86Q67.42 34.79 67.47 34.74L67.53 34.70L66.90 34.02Q66.27 33.35 65.60 32.73Q64.92 32.11 63.67 31.17Q62.42 30.23 61.17 29.46Q59.91 28.69 57.41 27.54Q54.91 26.39 52.21 25.62Q49.52 24.85 46.82 24.45Q44.13 24.05 41.53 23.98Q38.93 23.91 36.24 24.16Q33.54 24.40 30.94 24.99Q28.34 25.57 25.74 26.55Q23.15 27.53 21.03 28.68Q18.91 29.83 16.57 31.59Q14.22 33.35 12.68 34.89Q11.14 36.43 9.25 38.77L7.36 41.10L7.71 39.06Q8.06 37.01 8.65 35.08Q9.25 33.16 9.90 31.62Q10.56 30.08 11.43 28.44Q12.30 26.80 13.34 25.26Q14.37 23.72 15.51 22.38Q16.65 21.03 17.83 19.87Q19.01 18.72 20.69 17.42Q22.38 16.13 23.76 15.31Q25.15 14.48 26.84 13.69Q28.54 12.90 30.36 12.31Q32.19 11.72 34.02 11.33Q35.85 10.95 37.97 10.75Q40.09 10.55 41.91 10.58Q43.74 10.61 45.86 10.82Q47.98 11.04 50.23 11.41L52.48 11.79L51.77 11.00Q51.06 10.20 49.61 9.05Q48.17 7.90 44.99 6.18L41.82 4.45L45.28 4.82Q48.75 5.20 51.35 5.79Q53.95 6.38 55.49 6.95Q57.03 7.51 57.80 7.92Q58.57 8.32 59.58 9.09Q60.59 9.86 62.46 12.02Q64.34 14.19 65.59 15.26L66.84 16.33L66.77 15.12Q66.69 13.91 66.19 12.17Q65.69 10.44 64.86 8.71Q64.03 6.98 62.87 5.34ZM79.93 30.32L78.01 29.29L77.99 29.58Q77.96 29.88 78.27 30.94Q78.57 32.00 78.95 32.87Q79.34 33.73 79.69 34.21Q80.04 34.70 80.66 35.18Q81.28 35.66 83.50 36.57L85.71 37.47L85.18 35.99Q84.64 34.50 84.03 33.54Q83.41 32.58 82.64 31.97Q81.86 31.36 79.93 30.32Z"/><path fill="#0F766E" fill-rule="evenodd" d="M16.62 40.37Q16.85 38.55 16.92 38.46L16.99 38.38L17.08 38.51Q17.18 38.64 18.09 40.13Q19.01 41.63 20.19 43.26Q21.38 44.90 22.59 46.25Q23.79 47.59 24.72 48.43Q25.65 49.27 26.80 50.10Q27.96 50.94 28.92 51.48Q29.88 52.03 32.87 53.14Q35.85 54.24 36.81 54.72Q37.78 55.20 39.15 56.21Q40.53 57.22 41.91 58.57Q43.29 59.91 44.67 61.46Q46.05 63.01 46.53 63.69L47.02 64.37L44.51 62.97Q42.01 61.57 39.80 60.52Q37.58 59.46 35.95 58.95Q34.31 58.44 33.44 58.34Q32.58 58.25 32.34 58.31L32.11 58.37L32.80 59.53Q33.49 60.68 34.38 61.84Q35.26 62.99 36.16 63.96Q37.05 64.92 38.38 66.10Q39.70 67.28 42.30 69.00Q44.90 70.72 47.02 71.67Q49.13 72.63 50.77 73.13Q52.41 73.63 54.04 73.95Q55.68 74.26 58.86 74.44Q62.03 74.62 63.86 74.50Q65.69 74.38 67.33 74.13Q68.96 73.88 71.95 72.99Q74.93 72.10 76.18 71.52Q77.43 70.95 78.78 70.17Q80.13 69.38 81.47 68.40Q82.82 67.42 84.17 66.22Q85.52 65.01 86.55 63.91Q87.58 62.80 88.78 61.26Q89.98 59.72 91.69 56.86L93.41 54.00L93.48 55.32Q93.55 56.64 93.41 58.37Q93.27 60.11 92.98 61.45Q92.69 62.80 92.19 64.34Q91.69 65.88 90.26 68.77Q88.82 71.66 87.22 73.77Q85.62 75.89 84.70 76.86Q83.78 77.83 82.53 78.93Q81.28 80.03 78.97 81.55Q76.66 83.07 75.22 83.77Q73.77 84.46 72.23 85.01Q70.69 85.56 68.38 86.08Q66.07 86.59 64.34 86.77Q62.61 86.94 61.17 86.96Q59.72 86.97 56.83 86.75L53.95 86.53L53.90 86.60L53.86 86.67L54.58 87.38Q55.29 88.10 56.83 89.23Q58.37 90.37 60.20 91.29Q62.03 92.21 63.84 92.81L65.66 93.41L65.58 93.49Q65.50 93.57 63.67 93.73Q61.84 93.89 60.20 93.86Q58.57 93.84 56.83 93.59Q55.10 93.33 53.18 92.75Q51.25 92.16 49.42 91.31Q47.59 90.46 46.05 89.56Q44.51 88.66 42.78 87.50Q41.05 86.35 38.06 84.11L35.08 81.87L35.05 82.06Q35.02 82.24 35.42 83.50Q35.82 84.75 36.97 86.86Q38.11 88.98 39.61 90.91Q41.10 92.83 42.75 94.47L44.40 96.10L44.36 96.20L44.32 96.30L43.45 96.12Q42.59 95.93 40.76 95.37Q38.93 94.80 37.39 94.08Q35.85 93.35 34.98 92.82Q34.12 92.29 32.44 90.83Q30.76 89.37 29.82 88.21Q28.88 87.06 28.11 85.90Q27.34 84.75 24.69 80.32Q22.03 75.89 20.66 74.40Q19.30 72.91 18.24 72.24L17.18 71.58L17.34 72.58Q17.49 73.58 19.29 80.70Q21.08 87.83 21.05 87.92L21.03 88.00L20.93 87.94Q20.84 87.87 19.07 85.44Q17.30 83.01 15.85 80.51Q14.40 78.01 12.94 75.12Q11.48 72.23 10.35 69.64Q9.22 67.04 8.28 64.15Q7.34 61.26 6.94 58.57Q6.55 55.87 6.72 54.24Q6.88 52.60 7.10 51.54Q7.33 50.48 7.70 49.23Q8.08 47.98 8.49 47.12L8.90 46.26L9.94 48.27Q10.99 50.29 11.80 51.35Q12.61 52.41 14.32 53.76Q16.02 55.12 17.18 55.79Q18.33 56.46 19.23 56.84L20.13 57.22L19.01 54.14Q17.88 51.06 17.31 48.84Q16.74 46.63 16.57 44.42Q16.40 42.20 16.62 40.37ZM11.79 59.50Q11.40 59.51 11.19 59.71Q10.98 59.91 11.04 60.59Q11.10 61.26 11.39 61.94Q11.67 62.61 12.02 63.08Q12.37 63.55 12.94 64.06Q13.52 64.58 14.10 64.87Q14.68 65.17 15.45 65.37Q16.22 65.56 16.61 65.53L17.01 65.50L17.14 65.11Q17.26 64.73 17.14 64.15Q17.03 63.57 16.44 62.61Q15.86 61.65 15.36 61.19Q14.87 60.74 14.29 60.40Q13.71 60.06 12.94 59.77Q12.17 59.48 11.79 59.50Z"/><circle cx="52" cy="50" r="7" fill="#E6F7F4"/></svg>Fidjit<span style="color: #2DD4BF">PC</span></a>
-<nav aria-label="Analytics page" style="display: flex; flex-wrap: wrap; gap: 0 24px">
-<a class="nav-link" href="#how" style="color: #D5DFEC; font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; min-height: 44px">How it works</a>
-<a class="nav-link" href="#examples" style="color: #D5DFEC; font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; min-height: 44px">Examples</a>
-<a class="nav-link" href="#analytics-pricing" style="color: #D5DFEC; font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; min-height: 44px">Pricing</a>
-<a class="nav-link" href="#contact" style="color: #D5DFEC; font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; min-height: 44px">Contact</a>
-<a class="nav-link" href="/" style="color: #D5DFEC; font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; min-height: 44px">All IT services</a>
+<body class="page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="on-dark" id="top">
+<div class="header-bar">
+<a class="link-7" href="/"><svg class="brand-mark svg-1" width="40" height="40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="#2DD4BF" fill-rule="evenodd" d="M62.87 5.34L61.72 3.70L61.78 3.61L61.84 3.52L62.22 3.68Q62.61 3.84 64.34 4.72Q66.07 5.60 67.04 6.24Q68.00 6.89 69.15 7.91Q70.31 8.93 71.12 9.88Q71.94 10.83 72.69 11.98Q73.44 13.14 74.02 14.29Q74.61 15.45 75.41 17.66Q76.22 19.87 76.63 20.54Q77.05 21.21 78.23 22.37Q79.41 23.53 81.12 24.72L82.82 25.90L82.89 25.78Q82.96 25.65 82.84 25.07Q82.73 24.49 81.79 21.22Q80.85 17.95 80.68 16.79Q80.51 15.64 80.51 15.06Q80.51 14.48 80.61 14.41L80.70 14.34L81.41 15.18Q82.12 16.02 83.56 18.81Q85.00 21.61 89.24 31.90Q93.47 42.20 93.45 42.88Q93.43 43.55 93.03 44.79Q92.64 46.02 92.19 46.90Q91.74 47.79 91.23 48.39Q90.71 49.00 90.52 49.10L90.33 49.20L90.23 49.12Q90.14 49.04 89.39 47.64Q88.63 46.25 88.13 45.66Q87.63 45.07 85.52 43.62Q83.40 42.16 80.99 40.79Q78.59 39.42 78.50 39.46L78.42 39.51L78.48 39.80Q78.55 40.09 79.87 44.32Q81.20 48.56 82.47 49.42L83.74 50.29L82.89 51.32Q82.05 52.35 81.28 52.98Q80.51 53.60 79.93 53.91L79.36 54.23L76.97 50.81Q74.59 47.40 73.16 45.76Q71.73 44.13 70.44 43.16Q69.15 42.19 66.84 41.19Q64.53 40.20 63.67 39.69Q62.80 39.18 61.27 37.90Q59.73 36.62 58.69 35.47L57.66 34.31L57.73 34.23Q57.80 34.14 60.97 34.53Q64.15 34.93 65.79 34.86Q67.42 34.79 67.47 34.74L67.53 34.70L66.90 34.02Q66.27 33.35 65.60 32.73Q64.92 32.11 63.67 31.17Q62.42 30.23 61.17 29.46Q59.91 28.69 57.41 27.54Q54.91 26.39 52.21 25.62Q49.52 24.85 46.82 24.45Q44.13 24.05 41.53 23.98Q38.93 23.91 36.24 24.16Q33.54 24.40 30.94 24.99Q28.34 25.57 25.74 26.55Q23.15 27.53 21.03 28.68Q18.91 29.83 16.57 31.59Q14.22 33.35 12.68 34.89Q11.14 36.43 9.25 38.77L7.36 41.10L7.71 39.06Q8.06 37.01 8.65 35.08Q9.25 33.16 9.90 31.62Q10.56 30.08 11.43 28.44Q12.30 26.80 13.34 25.26Q14.37 23.72 15.51 22.38Q16.65 21.03 17.83 19.87Q19.01 18.72 20.69 17.42Q22.38 16.13 23.76 15.31Q25.15 14.48 26.84 13.69Q28.54 12.90 30.36 12.31Q32.19 11.72 34.02 11.33Q35.85 10.95 37.97 10.75Q40.09 10.55 41.91 10.58Q43.74 10.61 45.86 10.82Q47.98 11.04 50.23 11.41L52.48 11.79L51.77 11.00Q51.06 10.20 49.61 9.05Q48.17 7.90 44.99 6.18L41.82 4.45L45.28 4.82Q48.75 5.20 51.35 5.79Q53.95 6.38 55.49 6.95Q57.03 7.51 57.80 7.92Q58.57 8.32 59.58 9.09Q60.59 9.86 62.46 12.02Q64.34 14.19 65.59 15.26L66.84 16.33L66.77 15.12Q66.69 13.91 66.19 12.17Q65.69 10.44 64.86 8.71Q64.03 6.98 62.87 5.34ZM79.93 30.32L78.01 29.29L77.99 29.58Q77.96 29.88 78.27 30.94Q78.57 32.00 78.95 32.87Q79.34 33.73 79.69 34.21Q80.04 34.70 80.66 35.18Q81.28 35.66 83.50 36.57L85.71 37.47L85.18 35.99Q84.64 34.50 84.03 33.54Q83.41 32.58 82.64 31.97Q81.86 31.36 79.93 30.32Z"/><path fill="#0F766E" fill-rule="evenodd" d="M16.62 40.37Q16.85 38.55 16.92 38.46L16.99 38.38L17.08 38.51Q17.18 38.64 18.09 40.13Q19.01 41.63 20.19 43.26Q21.38 44.90 22.59 46.25Q23.79 47.59 24.72 48.43Q25.65 49.27 26.80 50.10Q27.96 50.94 28.92 51.48Q29.88 52.03 32.87 53.14Q35.85 54.24 36.81 54.72Q37.78 55.20 39.15 56.21Q40.53 57.22 41.91 58.57Q43.29 59.91 44.67 61.46Q46.05 63.01 46.53 63.69L47.02 64.37L44.51 62.97Q42.01 61.57 39.80 60.52Q37.58 59.46 35.95 58.95Q34.31 58.44 33.44 58.34Q32.58 58.25 32.34 58.31L32.11 58.37L32.80 59.53Q33.49 60.68 34.38 61.84Q35.26 62.99 36.16 63.96Q37.05 64.92 38.38 66.10Q39.70 67.28 42.30 69.00Q44.90 70.72 47.02 71.67Q49.13 72.63 50.77 73.13Q52.41 73.63 54.04 73.95Q55.68 74.26 58.86 74.44Q62.03 74.62 63.86 74.50Q65.69 74.38 67.33 74.13Q68.96 73.88 71.95 72.99Q74.93 72.10 76.18 71.52Q77.43 70.95 78.78 70.17Q80.13 69.38 81.47 68.40Q82.82 67.42 84.17 66.22Q85.52 65.01 86.55 63.91Q87.58 62.80 88.78 61.26Q89.98 59.72 91.69 56.86L93.41 54.00L93.48 55.32Q93.55 56.64 93.41 58.37Q93.27 60.11 92.98 61.45Q92.69 62.80 92.19 64.34Q91.69 65.88 90.26 68.77Q88.82 71.66 87.22 73.77Q85.62 75.89 84.70 76.86Q83.78 77.83 82.53 78.93Q81.28 80.03 78.97 81.55Q76.66 83.07 75.22 83.77Q73.77 84.46 72.23 85.01Q70.69 85.56 68.38 86.08Q66.07 86.59 64.34 86.77Q62.61 86.94 61.17 86.96Q59.72 86.97 56.83 86.75L53.95 86.53L53.90 86.60L53.86 86.67L54.58 87.38Q55.29 88.10 56.83 89.23Q58.37 90.37 60.20 91.29Q62.03 92.21 63.84 92.81L65.66 93.41L65.58 93.49Q65.50 93.57 63.67 93.73Q61.84 93.89 60.20 93.86Q58.57 93.84 56.83 93.59Q55.10 93.33 53.18 92.75Q51.25 92.16 49.42 91.31Q47.59 90.46 46.05 89.56Q44.51 88.66 42.78 87.50Q41.05 86.35 38.06 84.11L35.08 81.87L35.05 82.06Q35.02 82.24 35.42 83.50Q35.82 84.75 36.97 86.86Q38.11 88.98 39.61 90.91Q41.10 92.83 42.75 94.47L44.40 96.10L44.36 96.20L44.32 96.30L43.45 96.12Q42.59 95.93 40.76 95.37Q38.93 94.80 37.39 94.08Q35.85 93.35 34.98 92.82Q34.12 92.29 32.44 90.83Q30.76 89.37 29.82 88.21Q28.88 87.06 28.11 85.90Q27.34 84.75 24.69 80.32Q22.03 75.89 20.66 74.40Q19.30 72.91 18.24 72.24L17.18 71.58L17.34 72.58Q17.49 73.58 19.29 80.70Q21.08 87.83 21.05 87.92L21.03 88.00L20.93 87.94Q20.84 87.87 19.07 85.44Q17.30 83.01 15.85 80.51Q14.40 78.01 12.94 75.12Q11.48 72.23 10.35 69.64Q9.22 67.04 8.28 64.15Q7.34 61.26 6.94 58.57Q6.55 55.87 6.72 54.24Q6.88 52.60 7.10 51.54Q7.33 50.48 7.70 49.23Q8.08 47.98 8.49 47.12L8.90 46.26L9.94 48.27Q10.99 50.29 11.80 51.35Q12.61 52.41 14.32 53.76Q16.02 55.12 17.18 55.79Q18.33 56.46 19.23 56.84L20.13 57.22L19.01 54.14Q17.88 51.06 17.31 48.84Q16.74 46.63 16.57 44.42Q16.40 42.20 16.62 40.37ZM11.79 59.50Q11.40 59.51 11.19 59.71Q10.98 59.91 11.04 60.59Q11.10 61.26 11.39 61.94Q11.67 62.61 12.02 63.08Q12.37 63.55 12.94 64.06Q13.52 64.58 14.10 64.87Q14.68 65.17 15.45 65.37Q16.22 65.56 16.61 65.53L17.01 65.50L17.14 65.11Q17.26 64.73 17.14 64.15Q17.03 63.57 16.44 62.61Q15.86 61.65 15.36 61.19Q14.87 60.74 14.29 60.40Q13.71 60.06 12.94 59.77Q12.17 59.48 11.79 59.50Z"/><circle cx="52" cy="50" r="7" fill="#E6F7F4"/></svg><span class="brand-name">Fidjit<span class="box-19">PC</span></span></a>
+<nav class="main-nav" aria-label="Analytics page">
+<a class="nav-link nav-link-text" href="#how">How it works</a>
+<a class="nav-link nav-link-text" href="#examples">Examples</a>
+<a class="nav-link nav-link-text" href="#analytics-pricing">Pricing</a>
+<a class="nav-link nav-link-text" href="#contact">Contact</a>
+<a class="nav-link nav-link-text" href="/">All IT services</a>
 </nav>
 </div>
-
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 56px 24px 72px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
-<div style="font-size: 15px; font-weight: 600; letter-spacing: 2.5px; color: #2DD4BF">DATA ANALYTICS FOR SMALL BUSINESS</div>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 64px); line-height: 1.05; max-width: 860px">Your data already knows what's going wrong.</h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #C3D0E0; max-width: 740px">I pull the numbers out of the systems you already use, put them side by side, and show you the trends and the problems in plain language, with a short list of what to do about them. Once, or every month.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#analytics-pricing" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2DD4BF; color: #0E1A2B; font-weight: 600; font-size: 16px; border-radius: 10px; box-sizing: border-box">See prices</a>
-<a href="#sample" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2DD4BF; color: #0E1A2B; font-weight: 600; font-size: 16px; border-radius: 10px; box-sizing: border-box">Samples</a>
-<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2DD4BF; color: #0E1A2B; font-weight: 600; font-size: 16px; border-radius: 10px; box-sizing: border-box">Book a free 30-minute call</a>
+</header>
+<main id="main" class="site-main">
+<div class="on-dark">
+<div class="wrap-3">
+<div class="eyebrow-4">DATA ANALYTICS FOR SMALL BUSINESS</div>
+<h1 class="title-4">Your data already knows what's going wrong.</h1>
+<p class="text-15">I pull the numbers out of the systems you already use, put them side by side, and show you the trends and the problems in plain language, with a short list of what to do about them. Once, or every month.</p>
+<div class="row-10">
+<a class="button-1" href="#analytics-pricing">See prices</a>
+<a class="button-1" href="#sample">Samples</a>
+<a class="button-1" href="#contact">Book a free 30-minute call</a>
 </div>
 </div>
 </div>
 
-<div id="what" style="background: #F6F8FB">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 10px; max-width: 720px">
-<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #0F766E">WHAT I DO</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; color: #0E1A2B">Extract. Find the trends. Name the problems.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5B72">Accounting, operations and IT experience in one person, so the report makes sense to the owner, the office manager and the bookkeeper.</p>
+<div class="box-5" id="what">
+<div class="wrap-1">
+<div class="row-6">
+<div class="eyebrow-1">WHAT I DO</div>
+<h2 class="heading-2">Extract. Find the trends. Name the problems.</h2>
+<p class="text-6">Accounting, operations and IT experience in one person, so the report makes sense to the owner, the office manager and the bookkeeper.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="row-7">
 
-<div style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #D6DFEA; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
-<div style="width: 48px; height: 48px; border-radius: 12px; background: #E6F7F4; color: #0F766E; display: flex; align-items: center; justify-content: center">
+<div class="card-6">
+<div class="row-3">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"></path><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"></path></svg>
 </div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2; color: #0E1A2B">Extract &amp; clean</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5B72">I pull exports or reports from your accounting, point of sale, scheduling and spreadsheets, fix the duplicates and gaps, and combine them into one clean data set you keep.</p>
+<h3 class="heading-1">Extract &amp; clean</h3>
+<p class="text-1">I pull exports or reports from your accounting, point of sale, scheduling and spreadsheets, fix the duplicates and gaps, and combine them into one clean data set you keep.</p>
 </div>
 
-<div style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #D6DFEA; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
-<div style="width: 48px; height: 48px; border-radius: 12px; background: #E6F7F4; color: #0F766E; display: flex; align-items: center; justify-content: center">
+<div class="card-6">
+<div class="row-3">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"></path><path d="M4 16l5-5 4 3 7-8"></path><path d="M15 6h5v5"></path></svg>
 </div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2; color: #0E1A2B">Run the trends</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5B72">Month over month and year over year: revenue, volume, costs, busy times and slow times, by service, location or staff member. Charts you can read in a minute.</p>
+<h3 class="heading-1">Run the trends</h3>
+<p class="text-1">Month over month and year over year: revenue, volume, costs, busy times and slow times, by service, location or staff member. Charts you can read in a minute.</p>
 </div>
 
-<div style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #D6DFEA; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
-<div style="width: 48px; height: 48px; border-radius: 12px; background: #E6F7F4; color: #0F766E; display: flex; align-items: center; justify-content: center">
+<div class="card-6">
+<div class="row-3">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-5-5"></path><path d="M11 8v3M11 14h.01"></path></svg>
 </div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2; color: #0E1A2B">Find the problems</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5B72">Unpaid invoices aging out, no-shows creeping up, a product that sells but loses money, overtime that tracks a scheduling gap. Each one comes with a suggested fix.</p>
+<h3 class="heading-1">Find the problems</h3>
+<p class="text-1">Unpaid invoices aging out, no-shows creeping up, a product that sells but loses money, overtime that tracks a scheduling gap. Each one comes with a suggested fix.</p>
 </div>
 
 </div>
 </div>
 </div>
 
-<div id="how" style="background: #FFFFFF">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 10px; max-width: 720px">
-<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #0F766E">HOW IT WORKS</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; color: #0E1A2B">Five steps, no surprises.</h2>
+<div class="box-6" id="how">
+<div class="wrap-1">
+<div class="row-6">
+<div class="eyebrow-1">HOW IT WORKS</div>
+<h2 class="heading-2">Five steps, no surprises.</h2>
 </div>
-<div style="display: flex; flex-direction: column">
-<div style="display: flex; gap: 20px; padding: 20px 0; border-top: 1px solid #E3E9F1"><span style="flex: 0 0 44px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #0F766E">1</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Free 30-minute call</span><span style="font-size: 16px; line-height: 1.55; color: #4A5B72">What questions keep coming up, what systems you use, and what a useful answer looks like. You get a fixed price before any work starts.</span></div></div>
-<div style="display: flex; gap: 20px; padding: 20px 0; border-top: 1px solid #E3E9F1"><span style="flex: 0 0 44px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #0F766E">2</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Extract</span><span style="font-size: 16px; line-height: 1.55; color: #4A5B72">You send exports, or give me read-only access. I never need to change anything in your systems.</span></div></div>
-<div style="display: flex; gap: 20px; padding: 20px 0; border-top: 1px solid #E3E9F1"><span style="flex: 0 0 44px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #0F766E">3</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Clean &amp; combine</span><span style="font-size: 16px; line-height: 1.55; color: #4A5B72">Duplicates, mismatched names and missing months get fixed, and the sources are joined so they can be compared.</span></div></div>
-<div style="display: flex; gap: 20px; padding: 20px 0; border-top: 1px solid #E3E9F1"><span style="flex: 0 0 44px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #0F766E">4</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Analyze</span><span style="font-size: 16px; line-height: 1.55; color: #4A5B72">Trends, outliers and problem areas, checked against what you told me on the call.</span></div></div>
-<div style="display: flex; gap: 20px; padding: 20px 0; border-top: 1px solid #E3E9F1; border-bottom: 1px solid #E3E9F1"><span style="flex: 0 0 44px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #0F766E">5</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Report &amp; walkthrough</span><span style="font-size: 16px; line-height: 1.55; color: #4A5B72">A short written report, the charts, the cleaned data, and an action plan, reviewed together. On a monthly plan, the extract and report repeat on a schedule.</span></div></div>
-</div>
-</div>
-</div>
-
-<div id="examples" style="background: #0E1A2B; color: #F3F6FA">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 10px; max-width: 720px">
-<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #2DD4BF">EXAMPLES</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1">Questions I can answer from your data.</h2>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 300px; min-width: 0; background: #16273D; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Healthcare offices</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C3D0E0">Which days and providers have the most no-shows? How old are outstanding claims, and which payers are slowest? Is the schedule full where demand actually is?</p>
-</div>
-<div style="flex: 1 1 300px; min-width: 0; background: #16273D; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Retail &amp; restaurants</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C3D0E0">What sells, what sits, and what loses money after cost? Which hours are overstaffed? Are refunds, voids or discounts climbing?</p>
-</div>
-<div style="flex: 1 1 300px; min-width: 0; background: #16273D; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Service businesses</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C3D0E0">Which jobs and customers are most profitable? How long do invoices take to get paid? Where is time going that never gets billed?</p>
-</div>
+<div class="row-9">
+<div class="row-11"><span class="box-7">1</span><div class="row-4"><span class="box-11">Free 30-minute call</span><span class="box-10">What questions keep coming up, what systems you use, and what a useful answer looks like. You get a fixed price before any work starts.</span></div></div>
+<div class="row-11"><span class="box-7">2</span><div class="row-4"><span class="box-11">Extract</span><span class="box-10">You send exports, or give me read-only access. I never need to change anything in your systems.</span></div></div>
+<div class="row-11"><span class="box-7">3</span><div class="row-4"><span class="box-11">Clean &amp; combine</span><span class="box-10">Duplicates, mismatched names and missing months get fixed, and the sources are joined so they can be compared.</span></div></div>
+<div class="row-11"><span class="box-7">4</span><div class="row-4"><span class="box-11">Analyze</span><span class="box-10">Trends, outliers and problem areas, checked against what you told me on the call.</span></div></div>
+<div class="row-16"><span class="box-7">5</span><div class="row-4"><span class="box-11">Report &amp; walkthrough</span><span class="box-10">A short written report, the charts, the cleaned data, and an action plan, reviewed together. On a monthly plan, the extract and report repeat on a schedule.</span></div></div>
 </div>
 </div>
 </div>
 
-<div id="sample" style="background: #FFFFFF">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
-<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #0F766E">SAMPLE REPORT</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; color: #0E1A2B">See what you get.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A5B72">A made-up heating and air company's sales export, turned into plain answers: Are sales up? What's driving it? Which customers have gone quiet? Can the numbers be trusted? Every report comes with a matching Excel workbook.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A5B72">The business and data are fictional. The layout is the same as a real FidjitPC report.</p>
+<div class="on-dark" id="examples">
+<div class="wrap-1">
+<div class="row-6">
+<div class="eyebrow-3">EXAMPLES</div>
+<h2 class="heading-4">Questions I can answer from your data.</h2>
+</div>
+<div class="row-7">
+<div class="card-5">
+<h3 class="heading-5">Healthcare offices</h3>
+<p class="text-3">Which days and providers have the most no-shows? How old are outstanding claims, and which payers are slowest? Is the schedule full where demand actually is?</p>
+</div>
+<div class="card-5">
+<h3 class="heading-5">Retail &amp; restaurants</h3>
+<p class="text-3">What sells, what sits, and what loses money after cost? Which hours are overstaffed? Are refunds, voids or discounts climbing?</p>
+</div>
+<div class="card-5">
+<h3 class="heading-5">Service businesses</h3>
+<p class="text-3">Which jobs and customers are most profitable? How long do invoices take to get paid? Where is time going that never gets billed?</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="box-6" id="sample">
+<div class="wrap-1">
+<div class="row-14">
+<div class="eyebrow-1">SAMPLE REPORT</div>
+<h2 class="heading-2">See what you get.</h2>
+<p class="text-8">A made-up heating and air company's sales export, turned into plain answers: Are sales up? What's driving it? Which customers have gone quiet? Can the numbers be trusted? Every report comes with a matching Excel workbook.</p>
+<p class="text-2">The business and data are fictional. The layout is the same as a real FidjitPC report.</p>
 </div>
 <div class="sample-grid">
-<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
-<img src="/samples/yoy-sales-answer.png" alt="Sample report page: seven business questions answered from the data, with headline numbers" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
-<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">The answer.</b> Seven questions, answered in plain language, with the headline numbers.</figcaption>
+<figure class="row-12">
+<img src="/samples/yoy-sales-answer.webp" width="1224" height="1347" alt="Sample report page: seven business questions answered from the data, with headline numbers" loading="lazy" class="sample-img image-1" tabindex="0" role="button">
+<figcaption class="box-13"><b class="box-12">The answer.</b> Seven questions, answered in plain language, with the headline numbers.</figcaption>
 </figure>
-<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
-<img src="/samples/yoy-sales-monthly.png" alt="Sample report page: monthly sales chart comparing 2025 and 2026, running total and table" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
-<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">Monthly trends.</b> This year against last, month by month, with a running total.</figcaption>
+<figure class="row-12">
+<img src="/samples/yoy-sales-monthly.webp" width="1224" height="1668" alt="Sample report page: monthly sales chart comparing 2025 and 2026, running total and table" loading="lazy" class="sample-img image-1" tabindex="0" role="button">
+<figcaption class="box-13"><b class="box-12">Monthly trends.</b> This year against last, month by month, with a running total.</figcaption>
 </figure>
-<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
-<img src="/samples/yoy-sales-lost-customers.png" alt="Sample report page: commercial accounts that stopped buying and homeowners who haven't called back" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
-<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">Lost customers.</b> Who stopped buying, what they were worth, and who to call first.</figcaption>
+<figure class="row-12">
+<img src="/samples/yoy-sales-lost-customers.webp" width="1224" height="1751" alt="Sample report page: commercial accounts that stopped buying and homeowners who haven't called back" loading="lazy" class="sample-img image-1" tabindex="0" role="button">
+<figcaption class="box-13"><b class="box-12">Lost customers.</b> Who stopped buying, what they were worth, and who to call first.</figcaption>
 </figure>
-<figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
-<img src="/samples/yoy-sales-action-plan.png" alt="Sample report page: action plan with five next steps and timing" loading="lazy" class="sample-img" tabindex="0" role="button" style="width: 100%; height: auto; display: block; cursor: zoom-in; border: 1px solid #D6DFEA; border-radius: 12px; box-shadow: 0 8px 24px rgba(14, 26, 43, 0.10)">
-<figcaption style="font-size: 15px; line-height: 1.5; color: #4A5B72"><b style="color: #0E1A2B">Action plan.</b> What to do next, and when.</figcaption>
+<figure class="row-12">
+<img src="/samples/yoy-sales-action-plan.webp" width="1224" height="813" alt="Sample report page: action plan with five next steps and timing" loading="lazy" class="sample-img image-1" tabindex="0" role="button">
+<figcaption class="box-13"><b class="box-12">Action plan.</b> What to do next, and when.</figcaption>
 </figure>
 </div>
-<dialog id="sample-viewer" aria-label="Sample report page"><img alt=""></dialog>
+<dialog id="sample-viewer" aria-label="Sample report page"><img src="/samples/yoy-sales-answer.webp" width="1224" height="1347" alt=""></dialog>
 <script>
 (function () {
   var dlg = document.getElementById('sample-viewer'), big = dlg.querySelector('img');
@@ -192,86 +184,73 @@ a.card-link:hover{text-decoration:underline}
 </div>
 </div>
 
-<div id="analytics-pricing" style="background: #F6F8FB">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 10px; max-width: 720px">
-<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #0F766E">PRICING</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; color: #0E1A2B">One-time answers or a monthly check-in.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5B72">Every project gets a fixed quote after the free call, so you know the cost up front.</p>
+<div class="box-5" id="analytics-pricing">
+<div class="wrap-1">
+<div class="row-6">
+<div class="eyebrow-1">PRICING</div>
+<h2 class="heading-2">One-time answers or a monthly check-in.</h2>
+<p class="text-6">Every project gets a fixed quote after the free call, so you know the cost up front.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="row-7">
 
-<div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #D6DFEA; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column">
-<h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; color: #0E1A2B">One-time</h3>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Data checkup</span><span style="font-size: 14px; color: #4A5B72">One or two sources, 12 months of trends, top problems, 30-minute walkthrough</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">$450 flat</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Deep dive &amp; action plan</span><span style="font-size: 14px; color: #4A5B72">Up to four sources, root causes, written action plan</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">From $1,200</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Dashboard build</span><span style="font-size: 14px; color: #4A5B72">A live dashboard you can refresh yourself</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">From $900</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Data extraction or cleanup only</span><span style="font-size: 14px; color: #4A5B72">Exports, migrations, spreadsheet repair</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">$100/hr</span></div>
-</div>
-
-<div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #D6DFEA; border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column">
-<h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; color: #0E1A2B">Recurring</h3>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Monthly report</span><span style="font-size: 14px; color: #4A5B72">One or two sources, key numbers and trends, problems flagged by email</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">$250/mo</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Monthly insight</span><span style="font-size: 14px; color: #4A5B72">Up to four sources, dashboard refresh, 30-minute review call each month</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">$500/mo</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Quarterly review</span><span style="font-size: 14px; color: #4A5B72">Full trend report and updated action plan every three months</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">$600/qtr</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid #E3E9F1"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Setup</span><span style="font-size: 14px; color: #4A5B72">Starts with a data checkup; waived with a 6-month commitment</span></div><span style="font-size: 20px; font-weight: 700; color: #0F766E; white-space: nowrap">$450</span></div>
+<div class="card-4">
+<h3 class="heading-3">One-time</h3>
+<div class="row-2"><div class="row-1"><span class="box-2">Data checkup</span><span class="box-1">One or two sources, 12 months of trends, top problems, 30-minute walkthrough</span></div><span class="box-3">$450 flat</span></div>
+<div class="row-2"><div class="row-1"><span class="box-2">Deep dive &amp; action plan</span><span class="box-1">Up to four sources, root causes, written action plan</span></div><span class="box-3">From $1,200</span></div>
+<div class="row-2"><div class="row-1"><span class="box-2">Dashboard build</span><span class="box-1">A live dashboard you can refresh yourself</span></div><span class="box-3">From $900</span></div>
+<div class="row-2"><div class="row-1"><span class="box-2">Data extraction or cleanup only</span><span class="box-1">Exports, migrations, spreadsheet repair</span></div><span class="box-3">$100/hr</span></div>
 </div>
 
-</div>
-<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B72">Starting rates. Recurring plans are month to month after any commitment. Software licenses, if needed, are extra. Healthcare data is handled under a business associate agreement, and de-identified data is used whenever it answers the question.</p>
-</div>
+<div class="card-4">
+<h3 class="heading-3">Recurring</h3>
+<div class="row-2"><div class="row-1"><span class="box-2">Monthly report</span><span class="box-1">One or two sources, key numbers and trends, problems flagged by email</span></div><span class="box-3">$250/mo</span></div>
+<div class="row-2"><div class="row-1"><span class="box-2">Monthly insight</span><span class="box-1">Up to four sources, dashboard refresh, 30-minute review call each month</span></div><span class="box-3">$500/mo</span></div>
+<div class="row-2"><div class="row-1"><span class="box-2">Quarterly review</span><span class="box-1">Full trend report and updated action plan every three months</span></div><span class="box-3">$600/qtr</span></div>
+<div class="row-2"><div class="row-1"><span class="box-2">Setup</span><span class="box-1">Starts with a data checkup; waived with a 6-month commitment</span></div><span class="box-3">$450</span></div>
 </div>
 
-<div id="data-care" style="background: #FFFFFF">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #0F766E">YOUR DATA</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 38px); line-height: 1.1; color: #0E1A2B">Handled like it's patient data, because sometimes it is.</h2>
 </div>
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column">
-<div style="padding: 14px 0; border-top: 1px solid #E3E9F1; font-size: 16px; line-height: 1.5; color: #0E1A2B">Read-only access or exports. Nothing in your systems gets changed.</div>
-<div style="padding: 14px 0; border-top: 1px solid #E3E9F1; font-size: 16px; line-height: 1.5; color: #0E1A2B">Only the fields the question needs.</div>
-<div style="padding: 14px 0; border-top: 1px solid #E3E9F1; font-size: 16px; line-height: 1.5; color: #0E1A2B">Encrypted storage, and your data is returned or deleted when the work ends.</div>
-<div style="padding: 14px 0; border-top: 1px solid #E3E9F1; border-bottom: 1px solid #E3E9F1; font-size: 16px; line-height: 1.5; color: #0E1A2B">You own the reports, the cleaned data and the dashboards.</div>
-</div>
+<p class="text-5">Starting rates. Recurring plans are month to month after any commitment. Software licenses, if needed, are extra. Healthcare data is handled under a business associate agreement, and de-identified data is used whenever it answers the question.</p>
 </div>
 </div>
 
-<div id="contact" style="background: #0E1A2B; color: #F3F6FA">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
-<div style="font-size: 14px; letter-spacing: 2.5px; font-weight: 600; color: #2DD4BF">CONTACT</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1">What question do you want answered?</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #C3D0E0; max-width: 640px">Tell me the question and the systems you use. I'll set up a free 30-minute call and follow up with a fixed price.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 240px; min-width: 0; background: #16273D; border-radius: 16px; padding: 22px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; letter-spacing: 2px; font-weight: 600; color: #A9B8CC">PHONE</span><a href="tel:+15412551969" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 24px; color: #F3F6FA">541-255-1969</a><span style="font-size: 15px; line-height: 1.4; color: #A9B8CC">Text or call, and I'll get back to you as soon as possible.</span></div>
-<div style="flex: 1 1 240px; min-width: 0; background: #16273D; border-radius: 16px; padding: 22px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; letter-spacing: 2px; font-weight: 600; color: #A9B8CC">EMAIL</span><a href="mailto:contact@fidjitpc.com" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 24px; color: #F3F6FA; overflow-wrap: anywhere">contact@fidjitpc.com</a></div>
+<div class="box-6" id="data-care">
+<div class="wrap-2">
+<div class="row-18">
+<div class="eyebrow-1">YOUR DATA</div>
+<h2 class="heading-8">Handled like it's patient data, because sometimes it is.</h2>
 </div>
-<style>
-.cf-field{display:flex;flex-direction:column;gap:6px;flex:1 1 220px;min-width:0}
-.cf-label{font-size:14px;font-weight:600;letter-spacing:.5px;color:#A9B8CC}
-.cf-input{font:inherit;font-size:16px;color:#F3F6FA;background:#0E1A2B;border:1.5px solid #3A5170;border-radius:10px;padding:12px 14px;min-height:48px;box-sizing:border-box;width:100%}
-.cf-input:focus{outline:2px solid #2DD4BF;outline-offset:1px;border-color:#2DD4BF}
-textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
-.cf-choice{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;color:#E7EEF7;cursor:pointer}
-.cf-choice input{width:20px;height:20px;accent-color:#2DD4BF}
-.cf-submit{font:inherit;font-weight:600;font-size:16px;min-height:48px;padding:0 28px;background:#2DD4BF;color:#0E1A2B;border:0;border-radius:10px;cursor:pointer}
-.cf-submit:hover{background:#5EEAD4}
-.cf-submit:disabled{opacity:.6;cursor:wait}
-.cf-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
-</style>
-<form id="contact-form" action="https://script.google.com/macros/s/AKfycbz8IhdR1Km3Zj-ufeQSvq5rovqlgS2FUfPFO8bhhHu8iQPw8p_ErGtHquIZdOMbBqPWLA/exec" method="post" style="position: relative; background: #16273D; border-radius: 16px; padding: 28px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; max-width: 860px">
-<div style="display: flex; flex-direction: column; gap: 4px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 24px">Send a request</span>
-<span style="font-size: 15px; line-height: 1.5; color: #A9B8CC">I'll get back to you as soon as possible with a price and a time.</span>
+<div class="row-17">
+<div class="box-15">Read-only access or exports. Nothing in your systems gets changed.</div>
+<div class="box-15">Only the fields the question needs.</div>
+<div class="box-15">Encrypted storage, and your data is returned or deleted when the work ends.</div>
+<div class="box-24">You own the reports, the cleaned data and the dashboards.</div>
+</div>
+</div>
 </div>
 
-<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 28px">
-<legend class="cf-label" style="padding: 0; margin-bottom: 4px">This is for</legend>
+<div class="on-dark" id="contact">
+<div class="wrap-4">
+<div class="eyebrow-3">CONTACT</div>
+<h2 class="heading-4">What question do you want answered?</h2>
+<p class="text-7">Tell me the question and the systems you use. I'll set up a free 30-minute call and follow up with a fixed price.</p>
+<div class="row-8">
+<div class="card-2"><span class="eyebrow-2">PHONE</span><a class="link-2" href="tel:+15412551969">541-255-1969</a><span class="box-18">Text or call, and I'll get back to you as soon as possible.</span></div>
+<div class="card-2"><span class="eyebrow-2">EMAIL</span><a class="link-3" href="mailto:contact@fidjitpc.com">contact@fidjitpc.com</a></div>
+</div>
+<form class="form-1" id="contact-form" action="https://script.google.com/macros/s/AKfycbz8IhdR1Km3Zj-ufeQSvq5rovqlgS2FUfPFO8bhhHu8iQPw8p_ErGtHquIZdOMbBqPWLA/exec" method="post">
+<div class="row-4">
+<span class="box-21">Send a request</span>
+<span class="box-23">I'll get back to you as soon as possible with a price and a time.</span>
+</div>
+
+<fieldset class="fieldset-1">
+<legend class="cf-label legend-1">This is for</legend>
 <label class="cf-choice"><input type="radio" name="customer_type" value="Home"> Home</label>
 <label class="cf-choice"><input type="radio" name="customer_type" value="Business" checked> Business</label>
 </fieldset>
 
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div class="row-8">
 <label class="cf-field"><span class="cf-label">Service</span>
 <select class="cf-input" name="service" id="cf-service" required>
 <option value="" disabled>Choose a service</option>
@@ -303,34 +282,34 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 </select></label>
 </div>
 
-<label class="cf-field" style="flex: none"><span class="cf-label">What's going on?</span>
+<label class="cf-field label-1"><span class="cf-label">What's going on?</span>
 <textarea class="cf-input" name="details" required maxlength="4000" placeholder="What you're seeing, what you've tried, and any deadline."></textarea>
-<span style="font-size: 14px; color: #A9B8CC">Please don't include passwords, account numbers or patient information.</span>
+<span class="box-17">Please don't include passwords, account numbers or patient information.</span>
 </label>
 
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div class="row-8">
 <label class="cf-field"><span class="cf-label">Name</span><input class="cf-input" name="name" required maxlength="200" autocomplete="name"></label>
 <label class="cf-field"><span class="cf-label">City</span><input class="cf-input" name="town" maxlength="200" autocomplete="address-level2" placeholder="e.g. Springfield"></label>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div class="row-8">
 <label class="cf-field"><span class="cf-label">Phone</span><input class="cf-input" name="phone" type="tel" maxlength="200" autocomplete="tel"></label>
 <label class="cf-field"><span class="cf-label">Email</span><input class="cf-input" name="email" type="email" maxlength="200" autocomplete="email"></label>
 </div>
-<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 28px">
-<legend class="cf-label" style="padding: 0; margin-bottom: 4px">Best way to reach you</legend>
+<fieldset class="fieldset-1">
+<legend class="cf-label legend-1">Best way to reach you</legend>
 <label class="cf-choice"><input type="radio" name="contact_pref" value="Text" required> Text</label>
 <label class="cf-choice"><input type="radio" name="contact_pref" value="Call"> Call</label>
 <label class="cf-choice"><input type="radio" name="contact_pref" value="Email"> Email</label>
 </fieldset>
-<span style="font-size: 14px; color: #A9B8CC; margin-top: -12px">Text or call needs a phone number; email needs an email address.</span>
+<span class="box-22">Text or call needs a phone number; email needs an email address.</span>
 
 <div class="cf-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
 
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<div class="row-15">
 <button class="cf-submit" id="cf-submit" type="submit">Send request</button>
-<p id="cf-status" role="status" aria-live="polite" style="margin: 0; font-size: 16px; line-height: 1.5"></p>
+<p class="text-10" id="cf-status" role="status" aria-live="polite"></p>
 </div>
-<span style="font-size: 14px; color: #A9B8CC">Your request goes only to me. See the <a href="/privacy/" style="color: #5EEAD4; text-decoration: underline">privacy notice</a>.</span>
+<span class="box-17">Your request goes only to me. See the <a class="link-6" href="/privacy/">privacy notice</a>.</span>
 </form>
 <script>
 (function () {
@@ -413,20 +392,18 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 
 </div>
 </div>
-
-<div style="background: #0A1422; color: #A9B8CC">
-<div style="width: 100%; max-width: 1120px; margin: 0 auto; padding: 28px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; font-size: 14px; line-height: 1.5">
+</main>
+<footer class="site-footer">
+<div class="footer-row">
 <span>© 2026 FidjitPC LLC · Eugene, Oregon · Eugene–Springfield and surrounding communities, out to the coast</span>
-<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
-<a class="nav-link" href="https://www.facebook.com/FidjitPC/" rel="noopener" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Facebook</a>
-<a class="nav-link" href="https://share.google/2wD7JVDTJJpCB35qN" rel="noopener" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Google reviews</a>
-<a class="nav-link" href="/" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">All IT services</a>
-<a class="nav-link" href="/privacy/" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Privacy</a>
-<a class="nav-link" href="#top" style="color: #D5DFEC; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500">Back to top</a>
+<div class="main-nav">
+<a class="nav-link footer-link" href="https://www.facebook.com/FidjitPC/" rel="noopener">Facebook</a>
+<a class="nav-link footer-link" href="https://share.google/2wD7JVDTJJpCB35qN" rel="noopener">Google reviews</a>
+<a class="nav-link footer-link" href="/">All IT services</a>
+<a class="nav-link footer-link" href="/privacy/">Privacy</a>
+<a class="nav-link footer-link" href="#top">Back to top</a>
 </div>
 </div>
-</div>
-
-</div>
+</footer>
 </body>
 </html>
