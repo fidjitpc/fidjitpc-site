@@ -241,3 +241,101 @@ textarea.cf-input{min-height:140px;resize:vertical;line-height:1.5}
 @media (max-width:370px){.home nav[aria-label="Main"]{column-gap:12px!important}}
 @media (min-width:1060px){#security{flex:0 1 calc((100% - 40px) / 3)!important}}
 @media (max-width:720px){.sample-grid{grid-template-columns:1fr}}
+
+/* ---- Draft additions for the 13-page site (added after the live site.css) */
+/* Menu */
+.site-menu ul{list-style:none;margin:0;padding:0}
+.site-menu>ul{display:flex;gap:0 26px;align-items:center}
+.site-menu li{position:relative}
+.menu-item{display:flex;align-items:center}
+.site-menu a[aria-current="page"],.site-menu a.in-section{color:var(--teal-400)}
+.menu-btn{display:none;font:inherit;font-weight:600;color:var(--ink-on-dark);background:transparent;border:1.5px solid var(--navy-600);border-radius:var(--radius-btn);min-height:44px;min-width:84px;padding:0 18px;cursor:pointer}
+.sub-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-14px;background:transparent;border:0;color:var(--nav-text);cursor:pointer}
+.sub-btn:hover{color:var(--teal-400)}
+.sub-btn svg{transition:transform .15s ease-out}
+.sub-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.sub-link{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;color:var(--nav-text);font-weight:500}
+.header-bar{padding-bottom:14px}
+@media (min-width:900px){
+  .submenu{position:absolute;top:100%;left:-14px;z-index:20;width:290px;display:none;background:var(--navy-800);border:1px solid var(--navy-600);border-radius:var(--radius-sm);box-shadow:0 16px 32px rgba(4,10,20,.45)}
+  .site-menu .submenu{padding:8px}
+  .has-sub.open .submenu{display:block}
+  html:not(.js) .has-sub:hover .submenu,html:not(.js) .has-sub:focus-within .submenu{display:block}
+  .sub-link:hover{background:var(--navy-900)}
+}
+@media (max-width:899.98px){
+  .js .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+  .site-menu{flex:1 0 100%}
+  .js .site-menu{display:none}
+  .js .site-menu.open{display:block}
+  .site-menu>ul{display:block;padding:8px 0 4px}
+  .site-menu>ul>li{border-top:1px solid var(--navy-600)}
+  .menu-item{justify-content:space-between}
+  .site-menu .nav-item{display:flex;min-height:50px;flex:1}
+  .js .submenu{display:none}
+  .js .has-sub.open .submenu{display:block}
+  .site-menu .submenu{padding:0 0 10px 4px}
+  .sub-btn{margin-right:0}
+}
+
+/* Sections */
+.hero-btns{padding-top:4px}
+.check-list--dark{color:var(--text-on-dark)}
+.check-list--dark .c-teal{color:var(--teal-400)}
+.check-list--grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px 40px}
+.split{display:grid;gap:20px 56px}
+@media (min-width:860px){.split{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card-grid--2{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.more-link--dark{color:var(--teal-300)}
+.link-row{display:flex;flex-wrap:wrap;gap:0 28px}
+.link-row .more-link{margin-top:0}
+.max-900{max-width:900px}
+.price-card{gap:normal}
+.price-card .price-row:first-child{border-top:0}
+.price-row .price-tag{text-align:right}
+.price-detail b{font-weight:600;color:var(--slate-700)}
+.qa{max-width:820px}
+.qa-item{border-top:var(--border-strong);padding:22px 0;display:flex;flex-direction:column;gap:8px}
+.qa-item h3{font-size:var(--text-xl);line-height:1.3}
+.steps{list-style:none;padding:0}
+.cost-table{width:100%;max-width:960px;border-collapse:collapse;background:var(--white);border:var(--border-strong);font-size:var(--text-base);line-height:1.5}
+.cost-table th,.cost-table td{text-align:left;vertical-align:top;padding:14px 18px;border-top:var(--border);color:var(--slate-600)}
+.cost-table thead th{border-top:0;font-size:var(--text-xs);font-weight:600;color:var(--slate-700)}
+.cost-table tbody th{font-weight:600;color:var(--navy-900)}
+@media (max-width:640px){
+  .cost-table thead{position:absolute;left:-10000px}
+  .cost-table,.cost-table tbody,.cost-table tr,.cost-table th,.cost-table td{display:block;box-sizing:border-box}
+  .cost-table tr{padding:14px 18px;border-top:var(--border)}
+  .cost-table tbody tr:first-child{border-top:0}
+  .cost-table tbody th,.cost-table td{padding:2px 0;border:0}
+  .cost-table td::before{content:attr(data-label) ": ";font-weight:600;color:var(--slate-700)}
+}
+.vh{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.jump{display:flex;flex-wrap:wrap;gap:0 24px;border-top:1px solid var(--navy-600);padding-top:8px}
+.about-grid{display:grid;gap:32px 64px}
+@media (min-width:860px){.about-grid{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}}
+.about-photo{align-self:start;display:block;width:100%;max-width:360px;height:auto;border-radius:var(--radius-card)}
+.signature{margin:8px 0 0;font-family:var(--font-display);font-weight:600;font-size:var(--text-xl);line-height:1.4;color:var(--navy-900)}
+.btn--outline{border:1.5px solid var(--teal-700);color:var(--teal-700)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sub-btn svg{transition:none}}
+.contact-top{padding-top:0}
+/* Some card wording starts lowercase in the source, so the first letter is shown as a capital. */
+/* Service lists: rows of 3 (or 4) cards on desktop, 2 on tablets, stacked on phones; leftover cards fill the last row */
+.services .subheading a{color:var(--teal-700);display:inline-flex;align-items:center;min-height:32px}
+.services .subheading a:hover{text-decoration:underline}
+.services .text::first-letter{text-transform:uppercase}
+.services .check-list{font-size:var(--text-base);margin-top:2px}
+@media (min-width:640px) and (max-width:899.98px){
+  .services{grid-template-columns:1fr 1fr}
+  .services>.card:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media (min-width:640px){.last-1>.card:last-child .check-list{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}}
+@media (min-width:900px){
+  .card-grid--3{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .card-grid--3>.card{grid-column:span 2}
+  .last-1>.card:last-child{grid-column:1/-1}
+  .last-2>.card:nth-last-child(-n+2){grid-column:span 3}
+  .card-grid--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .card-grid--4>.card{padding:24px 22px}
+}
